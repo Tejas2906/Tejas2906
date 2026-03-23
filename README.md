@@ -4,7 +4,7 @@
 ---
 
 ## 🚀 About Me
-- 🎯 Aspiring **Data Analyst **
+- 🎯 Aspiring **Data Analyst**
 - 📊 Strong in **Data Analytics, Power BI, SQL, Python**
 - 🤖 Building **Generative AI + Data Analytics Projects**
 - 🧠 Interested in solving **real-world problems using data**
